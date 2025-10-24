@@ -1,0 +1,1975 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1005</width>
+    <height>736</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QStackedWidget" name="SW">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>0</y>
+      <width>1001</width>
+      <height>721</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: rgb(193, 193, 193);
+background-color: rgb(255, 255, 255);</string>
+    </property>
+    <property name="currentIndex">
+     <number>2</number>
+    </property>
+    <widget class="QWidget" name="PRINCIPAL">
+     <property name="cursor">
+      <cursorShape>ArrowCursor</cursorShape>
+     </property>
+     <widget class="QListWidget" name="LISTA">
+      <property name="geometry">
+       <rect>
+        <x>670</x>
+        <y>180</y>
+        <width>311</width>
+        <height>211</height>
+       </rect>
+      </property>
+      <property name="cursor" stdset="0">
+       <cursorShape>PointingHandCursor</cursorShape>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-color: rgb(220, 220, 220);
+font: 14pt &quot;Consolas&quot;;
+border: 3px solid rgb(166, 166, 166)</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label">
+      <property name="geometry">
+       <rect>
+        <x>290</x>
+        <y>40</y>
+        <width>531</width>
+        <height>61</height>
+       </rect>
+      </property>
+      <property name="layoutDirection">
+       <enum>Qt::LeftToRight</enum>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">font: 36pt &quot;Arial&quot;;</string>
+      </property>
+      <property name="text">
+       <string>BASE DE DATOS </string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_2">
+      <property name="geometry">
+       <rect>
+        <x>60</x>
+        <y>190</y>
+        <width>551</width>
+        <height>71</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">font: 18pt &quot;Arial&quot;;</string>
+      </property>
+      <property name="text">
+       <string>UNIVERSIDAD AUTONOMA CHAPINGO</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_3">
+      <property name="geometry">
+       <rect>
+        <x>30</x>
+        <y>260</y>
+        <width>631</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">font: 17pt &quot;Arial&quot;;</string>
+      </property>
+      <property name="text">
+       <string>Departamento de Ingeniería Mecatrónica Agrícola</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_4">
+      <property name="geometry">
+       <rect>
+        <x>680</x>
+        <y>130</y>
+        <width>291</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <property name="toolTipDuration">
+       <number>-1</number>
+      </property>
+      <property name="layoutDirection">
+       <enum>Qt::LeftToRight</enum>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">font: 14pt &quot;Arial&quot;;
+border-color: rgb(85, 170, 0);
+border: 3px solid rgb(85,170,0);
+text-align: center;</string>
+      </property>
+      <property name="text">
+       <string>MENÚ PRINCIPAL</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_9">
+      <property name="geometry">
+       <rect>
+        <x>190</x>
+        <y>310</y>
+        <width>281</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">font: 17pt &quot;Arial&quot;;</string>
+      </property>
+      <property name="text">
+       <string>Mecatrónica Agrícola</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_10">
+      <property name="geometry">
+       <rect>
+        <x>160</x>
+        <y>350</y>
+        <width>321</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">font: 17pt &quot;Arial&quot;;</string>
+      </property>
+      <property name="text">
+       <string>Visión Por Computadora</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_11">
+      <property name="geometry">
+       <rect>
+        <x>260</x>
+        <y>390</y>
+        <width>81</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">font: 17pt &quot;Arial&quot;;</string>
+      </property>
+      <property name="text">
+       <string>6°6</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_12">
+      <property name="geometry">
+       <rect>
+        <x>30</x>
+        <y>430</y>
+        <width>451</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">font: 14pt &quot;Arial&quot;;</string>
+      </property>
+      <property name="text">
+       <string>Hernández Domínguez Angel Paul </string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_13">
+      <property name="geometry">
+       <rect>
+        <x>30</x>
+        <y>470</y>
+        <width>451</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">font: 14pt &quot;Arial&quot;;</string>
+      </property>
+      <property name="text">
+       <string>Hernández Hernández Brayan</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_14">
+      <property name="geometry">
+       <rect>
+        <x>30</x>
+        <y>510</y>
+        <width>451</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">font: 14pt &quot;Arial&quot;;</string>
+      </property>
+      <property name="text">
+       <string>Hernández Pérez Uziel Celestino </string>
+      </property>
+     </widget>
+    </widget>
+    <widget class="QWidget" name="MODULO_DE_CLIENTES">
+     <property name="cursor">
+      <cursorShape>PointingHandCursor</cursorShape>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">font: 16pt &quot;Consolas&quot;;</string>
+     </property>
+     <widget class="QStackedWidget" name="SW_CLIENTES">
+      <property name="geometry">
+       <rect>
+        <x>0</x>
+        <y>0</y>
+        <width>1001</width>
+        <height>681</height>
+       </rect>
+      </property>
+      <property name="currentIndex">
+       <number>2</number>
+      </property>
+      <widget class="QWidget" name="CLIENTES_MENU">
+       <widget class="QListWidget" name="LISTA_2">
+        <property name="geometry">
+         <rect>
+          <x>640</x>
+          <y>150</y>
+          <width>341</width>
+          <height>511</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">background-color: rgb(223, 223, 223);
+border-color: rgb(176, 176, 176);
+border: 3px solid rgb(176, 176, 176);</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_5">
+        <property name="geometry">
+         <rect>
+          <x>700</x>
+          <y>100</y>
+          <width>201</width>
+          <height>31</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">border: 3px solid rgb(170, 255, 0);
+text-align: center;
+font: 10pt &quot;Arial&quot;;</string>
+        </property>
+        <property name="text">
+         <string>MODULO DE CLIENTES</string>
+        </property>
+       </widget>
+      </widget>
+      <widget class="QWidget" name="NUEVO_CLIENTE">
+       <widget class="QTableWidget" name="TABLA_NC">
+        <property name="geometry">
+         <rect>
+          <x>240</x>
+          <y>110</y>
+          <width>481</width>
+          <height>341</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font: 11pt &quot;Consolas&quot;;
+background-color: rgb(225, 235, 255);</string>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="B_NC_REGRESAR">
+        <property name="geometry">
+         <rect>
+          <x>620</x>
+          <y>510</y>
+          <width>141</width>
+          <height>28</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>REGRESAR</string>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="B_NC_MP">
+        <property name="geometry">
+         <rect>
+          <x>360</x>
+          <y>510</y>
+          <width>231</width>
+          <height>31</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>MENÚ PRINCIPAL</string>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="B_NC_GUARDAR">
+        <property name="geometry">
+         <rect>
+          <x>220</x>
+          <y>510</y>
+          <width>121</width>
+          <height>28</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>GUARDAR</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_15">
+        <property name="geometry">
+         <rect>
+          <x>340</x>
+          <y>460</y>
+          <width>271</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font: 10pt &quot;Consolas&quot;;</string>
+        </property>
+        <property name="text">
+         <string>FECHAS EN FORMATO dd/mm/aaaa</string>
+        </property>
+       </widget>
+      </widget>
+      <widget class="QWidget" name="ACTUALIZAR_CLIENTE">
+       <widget class="QListWidget" name="LISTA_AC">
+        <property name="geometry">
+         <rect>
+          <x>680</x>
+          <y>70</y>
+          <width>291</width>
+          <height>511</height>
+         </rect>
+        </property>
+        <property name="cursor" stdset="0">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">background-color: rgb(223, 223, 223);
+border-color: rgb(176, 176, 176);
+border: 3px solid rgb(176, 176, 176);</string>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="B_AC_GUARDAR">
+        <property name="geometry">
+         <rect>
+          <x>670</x>
+          <y>610</y>
+          <width>141</width>
+          <height>28</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>GUARDAR</string>
+        </property>
+       </widget>
+       <widget class="QTableWidget" name="TABLA_AC">
+        <property name="geometry">
+         <rect>
+          <x>70</x>
+          <y>120</y>
+          <width>541</width>
+          <height>421</height>
+         </rect>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="B_AC_CANCELAR">
+        <property name="geometry">
+         <rect>
+          <x>830</x>
+          <y>610</y>
+          <width>141</width>
+          <height>28</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>CANCELAR</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_16">
+        <property name="geometry">
+         <rect>
+          <x>210</x>
+          <y>550</y>
+          <width>271</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font: 10pt &quot;Consolas&quot;;</string>
+        </property>
+        <property name="text">
+         <string>FECHAS EN FORMATO dd/mm/aaaa</string>
+        </property>
+       </widget>
+      </widget>
+      <widget class="QWidget" name="VER_CLIENTES">
+       <widget class="QPushButton" name="B_VC_MENU_PRINCIPAL">
+        <property name="geometry">
+         <rect>
+          <x>710</x>
+          <y>600</y>
+          <width>231</width>
+          <height>28</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>MENU PRINCIPAL</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="L_VC_2">
+        <property name="geometry">
+         <rect>
+          <x>350</x>
+          <y>240</y>
+          <width>101</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font: 75 12pt &quot;Consolas&quot;;
+color: rgb(255, 255, 255);
+background-color: rgb(0, 0, 0);
+gridline-color: rgb(171, 171, 171);</string>
+        </property>
+        <property name="text">
+         <string>F.D.I</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+       <widget class="QListWidget" name="LISTA_5">
+        <property name="geometry">
+         <rect>
+          <x>690</x>
+          <y>30</y>
+          <width>291</width>
+          <height>511</height>
+         </rect>
+        </property>
+        <property name="cursor" stdset="0">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">background-color: rgb(223, 223, 223);
+border-color: rgb(176, 176, 176);
+border: 3px solid rgb(176, 176, 176);</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="L_VC_INFORMACION_2">
+        <property name="geometry">
+         <rect>
+          <x>450</x>
+          <y>240</y>
+          <width>211</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">background-color: rgb(0, 0, 0);
+font: 12pt &quot;Consolas&quot;;
+color: rgb(255, 255, 255);
+border: 5px solidrgb(193, 193, 193);</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignTop</set>
+        </property>
+       </widget>
+       <widget class="QLabel" name="L_VC_INFORMACION_3">
+        <property name="geometry">
+         <rect>
+          <x>450</x>
+          <y>280</y>
+          <width>211</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">background-color: rgb(0, 0, 0);
+font: 12pt &quot;Consolas&quot;;
+color: rgb(255, 255, 255);
+border: 5px solidrgb(193, 193, 193);</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignTop</set>
+        </property>
+       </widget>
+       <widget class="QLabel" name="L_VC_1">
+        <property name="geometry">
+         <rect>
+          <x>350</x>
+          <y>200</y>
+          <width>101</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font: 75 12pt &quot;Consolas&quot;;
+color: rgb(255, 255, 255);
+background-color: rgb(0, 0, 0);
+gridline-color: rgb(171, 171, 171);</string>
+        </property>
+        <property name="text">
+         <string>NOMBRE</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+       <widget class="QLabel" name="L_VC_3">
+        <property name="geometry">
+         <rect>
+          <x>350</x>
+          <y>280</y>
+          <width>101</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font: 75 12pt &quot;Consolas&quot;;
+color: rgb(255, 255, 255);
+background-color: rgb(0, 0, 0);
+gridline-color: rgb(171, 171, 171);</string>
+        </property>
+        <property name="text">
+         <string>F.D.V</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+       <widget class="QLabel" name="L_VC_INFORMACION_1">
+        <property name="geometry">
+         <rect>
+          <x>450</x>
+          <y>200</y>
+          <width>211</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">background-color: rgb(0, 0, 0);
+font: 16pt &quot;Consolas&quot;;
+color: rgb(255, 255, 255);</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignTop</set>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="B_VC_REGRESAR">
+        <property name="geometry">
+         <rect>
+          <x>740</x>
+          <y>560</y>
+          <width>171</width>
+          <height>28</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>REGRESAR</string>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="B_VC_ELIMINAR">
+        <property name="geometry">
+         <rect>
+          <x>680</x>
+          <y>630</y>
+          <width>291</width>
+          <height>28</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>ELIMINAR REGISTRO</string>
+        </property>
+       </widget>
+      </widget>
+     </widget>
+    </widget>
+    <widget class="QWidget" name="FRUTAS">
+     <widget class="QStackedWidget" name="SW_FRUTAS">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>0</y>
+        <width>991</width>
+        <height>681</height>
+       </rect>
+      </property>
+      <widget class="QWidget" name="FRUTAS_MENU">
+       <widget class="QListWidget" name="LISTA_3">
+        <property name="geometry">
+         <rect>
+          <x>640</x>
+          <y>160</y>
+          <width>341</width>
+          <height>511</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">background-color: rgb(223, 223, 223);
+border-color: rgb(176, 176, 176);
+border: 3px solid rgb(176, 176, 176);</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_6">
+        <property name="geometry">
+         <rect>
+          <x>660</x>
+          <y>110</y>
+          <width>291</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="toolTipDuration">
+         <number>-1</number>
+        </property>
+        <property name="layoutDirection">
+         <enum>Qt::LeftToRight</enum>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font: 14pt &quot;Arial&quot;;
+border-color: rgb(85, 170, 0);
+border: 3px solid rgb(85,170,0);
+text-align: center;</string>
+        </property>
+        <property name="text">
+         <string>MENU FRUTAS</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </widget>
+      <widget class="QWidget" name="NUEVA_FRUTA">
+       <widget class="QPushButton" name="B_GUARDAR">
+        <property name="geometry">
+         <rect>
+          <x>250</x>
+          <y>580</y>
+          <width>93</width>
+          <height>28</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>GUARDAR</string>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="B_M_PRINCIPAL">
+        <property name="geometry">
+         <rect>
+          <x>380</x>
+          <y>590</y>
+          <width>141</width>
+          <height>21</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>MENÚ PRINCIPAL</string>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="B_REGRESAR">
+        <property name="geometry">
+         <rect>
+          <x>550</x>
+          <y>580</y>
+          <width>93</width>
+          <height>28</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>REGRESAR</string>
+        </property>
+       </widget>
+       <widget class="QTableWidget" name="TABLA_INFORMACION">
+        <property name="geometry">
+         <rect>
+          <x>220</x>
+          <y>180</y>
+          <width>481</width>
+          <height>341</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font: 11pt &quot;Consolas&quot;;
+background-color: rgb(225, 235, 255);</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_17">
+        <property name="geometry">
+         <rect>
+          <x>350</x>
+          <y>530</y>
+          <width>271</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font: 10pt &quot;Consolas&quot;;</string>
+        </property>
+        <property name="text">
+         <string>FECHAS EN FORMATO dd/mm/aaaa</string>
+        </property>
+       </widget>
+      </widget>
+      <widget class="QWidget" name="ACTUALIZAR_FRUTA">
+       <widget class="QListWidget" name="LISTA_AF">
+        <property name="geometry">
+         <rect>
+          <x>670</x>
+          <y>40</y>
+          <width>291</width>
+          <height>511</height>
+         </rect>
+        </property>
+        <property name="cursor" stdset="0">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">background-color: rgb(223, 223, 223);
+border-color: rgb(176, 176, 176);
+border: 3px solid rgb(176, 176, 176);</string>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="B_AF_GUARDAR">
+        <property name="geometry">
+         <rect>
+          <x>690</x>
+          <y>570</y>
+          <width>93</width>
+          <height>28</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>GUARDAR</string>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="B_AF_CANCELAR">
+        <property name="geometry">
+         <rect>
+          <x>830</x>
+          <y>570</y>
+          <width>93</width>
+          <height>28</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>CANCELAR</string>
+        </property>
+       </widget>
+       <widget class="QTableWidget" name="TABLA_AF">
+        <property name="geometry">
+         <rect>
+          <x>60</x>
+          <y>90</y>
+          <width>541</width>
+          <height>421</height>
+         </rect>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_18">
+        <property name="geometry">
+         <rect>
+          <x>200</x>
+          <y>520</y>
+          <width>271</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font: 10pt &quot;Consolas&quot;;</string>
+        </property>
+        <property name="text">
+         <string>FECHAS EN FORMATO dd/mm/aaaa</string>
+        </property>
+       </widget>
+      </widget>
+      <widget class="QWidget" name="VER_FRUTAS">
+       <widget class="QLabel" name="L_INFORMACION">
+        <property name="geometry">
+         <rect>
+          <x>450</x>
+          <y>170</y>
+          <width>211</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">background-color: rgb(0, 0, 0);
+font: 16pt &quot;Consolas&quot;;
+color: rgb(255, 255, 255);</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignTop</set>
+        </property>
+       </widget>
+       <widget class="QListWidget" name="LISTA_4">
+        <property name="geometry">
+         <rect>
+          <x>690</x>
+          <y>70</y>
+          <width>291</width>
+          <height>511</height>
+         </rect>
+        </property>
+        <property name="cursor" stdset="0">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">background-color: rgb(223, 223, 223);
+border-color: rgb(176, 176, 176);
+border: 3px solid rgb(176, 176, 176);</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="LEGENDAS">
+        <property name="geometry">
+         <rect>
+          <x>350</x>
+          <y>170</y>
+          <width>101</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font: 75 12pt &quot;Consolas&quot;;
+color: rgb(255, 255, 255);
+background-color: rgb(0, 0, 0);
+gridline-color: rgb(171, 171, 171);</string>
+        </property>
+        <property name="text">
+         <string>NOMBRE</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+       <widget class="QLabel" name="L_INFORMACION_2">
+        <property name="geometry">
+         <rect>
+          <x>450</x>
+          <y>210</y>
+          <width>211</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">background-color: rgb(0, 0, 0);
+font: 12pt &quot;Consolas&quot;;
+color: rgb(255, 255, 255);
+border: 5px solidrgb(193, 193, 193);</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignTop</set>
+        </property>
+       </widget>
+       <widget class="QLabel" name="LEGENDAS_2">
+        <property name="geometry">
+         <rect>
+          <x>350</x>
+          <y>210</y>
+          <width>101</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font: 75 12pt &quot;Consolas&quot;;
+color: rgb(255, 255, 255);
+background-color: rgb(0, 0, 0);
+gridline-color: rgb(171, 171, 171);</string>
+        </property>
+        <property name="text">
+         <string>F.D.I</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+       <widget class="QLabel" name="LEGENDAS_3">
+        <property name="geometry">
+         <rect>
+          <x>350</x>
+          <y>250</y>
+          <width>101</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font: 75 12pt &quot;Consolas&quot;;
+color: rgb(255, 255, 255);
+background-color: rgb(0, 0, 0);
+gridline-color: rgb(171, 171, 171);</string>
+        </property>
+        <property name="text">
+         <string>F.D.V</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+       <widget class="QLabel" name="LEGENDAS_4">
+        <property name="geometry">
+         <rect>
+          <x>350</x>
+          <y>290</y>
+          <width>101</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font: 75 12pt &quot;Consolas&quot;;
+color: rgb(255, 255, 255);
+background-color: rgb(0, 0, 0);
+gridline-color: rgb(171, 171, 171);</string>
+        </property>
+        <property name="text">
+         <string>UNIDADES</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+       <widget class="QLabel" name="LEGENDAS_5">
+        <property name="geometry">
+         <rect>
+          <x>350</x>
+          <y>330</y>
+          <width>101</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font: 75 12pt &quot;Consolas&quot;;
+color: rgb(255, 255, 255);
+background-color: rgb(0, 0, 0);
+gridline-color: rgb(171, 171, 171);</string>
+        </property>
+        <property name="text">
+         <string>CANTIDAD</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+       <widget class="QLabel" name="L_INFORMACION_3">
+        <property name="geometry">
+         <rect>
+          <x>450</x>
+          <y>250</y>
+          <width>211</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">background-color: rgb(0, 0, 0);
+font: 12pt &quot;Consolas&quot;;
+color: rgb(255, 255, 255);
+border: 5px solidrgb(193, 193, 193);</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignTop</set>
+        </property>
+       </widget>
+       <widget class="QLabel" name="L_INFORMACION_4">
+        <property name="geometry">
+         <rect>
+          <x>450</x>
+          <y>290</y>
+          <width>211</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">background-color: rgb(0, 0, 0);
+font: 12pt &quot;Consolas&quot;;
+color: rgb(255, 255, 255);
+border: 5px solidrgb(193, 193, 193);</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignTop</set>
+        </property>
+       </widget>
+       <widget class="QLabel" name="L_INFORMACION_5">
+        <property name="geometry">
+         <rect>
+          <x>450</x>
+          <y>330</y>
+          <width>211</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">background-color: rgb(0, 0, 0);
+font: 12pt &quot;Consolas&quot;;
+color: rgb(255, 255, 255);
+border: 5px solidrgb(193, 193, 193);</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignTop</set>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="B_VF_REGRESAR">
+        <property name="geometry">
+         <rect>
+          <x>710</x>
+          <y>600</y>
+          <width>93</width>
+          <height>28</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>REGRESAR</string>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="B_VF_MENU_PRINCIPAL">
+        <property name="geometry">
+         <rect>
+          <x>842</x>
+          <y>600</y>
+          <width>121</width>
+          <height>28</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>MENU PRINCIPAL</string>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="B_VF_ELIMINAR">
+        <property name="geometry">
+         <rect>
+          <x>780</x>
+          <y>650</y>
+          <width>93</width>
+          <height>28</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>ELIMINAR</string>
+        </property>
+       </widget>
+      </widget>
+     </widget>
+    </widget>
+    <widget class="QWidget" name="VENTAS">
+     <widget class="QStackedWidget" name="SW_VENTAS">
+      <property name="geometry">
+       <rect>
+        <x>0</x>
+        <y>0</y>
+        <width>1001</width>
+        <height>681</height>
+       </rect>
+      </property>
+      <widget class="QWidget" name="VENTAS_MENU">
+       <widget class="QLabel" name="label_7">
+        <property name="geometry">
+         <rect>
+          <x>660</x>
+          <y>110</y>
+          <width>291</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="toolTipDuration">
+         <number>-1</number>
+        </property>
+        <property name="layoutDirection">
+         <enum>Qt::LeftToRight</enum>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font: 14pt &quot;Arial&quot;;
+border-color: rgb(85, 170, 0);
+border: 3px solid rgb(85,170,0);
+text-align: center;</string>
+        </property>
+        <property name="text">
+         <string>MENU VENTAS</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+       <widget class="QListWidget" name="LISTA_6">
+        <property name="geometry">
+         <rect>
+          <x>640</x>
+          <y>160</y>
+          <width>341</width>
+          <height>511</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">background-color: rgb(223, 223, 223);
+border-color: rgb(176, 176, 176);
+border: 3px solid rgb(176, 176, 176);</string>
+        </property>
+       </widget>
+      </widget>
+      <widget class="QWidget" name="NUEVA_VENTA">
+       <widget class="QPushButton" name="B_NV_REGRESAR">
+        <property name="geometry">
+         <rect>
+          <x>550</x>
+          <y>600</y>
+          <width>93</width>
+          <height>28</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>REGRESAR</string>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="B_NV_MP">
+        <property name="geometry">
+         <rect>
+          <x>370</x>
+          <y>610</y>
+          <width>141</width>
+          <height>21</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>MENÚ PRINCIPAL</string>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="B_NV_GUARDAR">
+        <property name="geometry">
+         <rect>
+          <x>250</x>
+          <y>610</y>
+          <width>93</width>
+          <height>28</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>GUARDAR</string>
+        </property>
+       </widget>
+       <widget class="QTableWidget" name="TABLA_NV">
+        <property name="geometry">
+         <rect>
+          <x>310</x>
+          <y>140</y>
+          <width>481</width>
+          <height>341</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font: 11pt &quot;Consolas&quot;;
+background-color: rgb(225, 235, 255);</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_19">
+        <property name="geometry">
+         <rect>
+          <x>420</x>
+          <y>500</y>
+          <width>271</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font: 10pt &quot;Consolas&quot;;</string>
+        </property>
+        <property name="text">
+         <string>FECHAS EN FORMATO dd/mm/aaaa</string>
+        </property>
+       </widget>
+      </widget>
+      <widget class="QWidget" name="VER_VENTAS">
+       <widget class="QLabel" name="L_VV_1">
+        <property name="geometry">
+         <rect>
+          <x>340</x>
+          <y>210</y>
+          <width>101</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font: 75 12pt &quot;Consolas&quot;;
+color: rgb(255, 255, 255);
+background-color: rgb(0, 0, 0);
+gridline-color: rgb(171, 171, 171);</string>
+        </property>
+        <property name="text">
+         <string>CLIENTE</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+       <widget class="QLabel" name="L_VV_2">
+        <property name="geometry">
+         <rect>
+          <x>340</x>
+          <y>250</y>
+          <width>101</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font: 75 12pt &quot;Consolas&quot;;
+color: rgb(255, 255, 255);
+background-color: rgb(0, 0, 0);
+gridline-color: rgb(171, 171, 171);</string>
+        </property>
+        <property name="text">
+         <string>CANTIDAD</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="B_VV_REGRESAR">
+        <property name="geometry">
+         <rect>
+          <x>700</x>
+          <y>640</y>
+          <width>93</width>
+          <height>28</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>REGRESAR</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="L_VV_3">
+        <property name="geometry">
+         <rect>
+          <x>340</x>
+          <y>290</y>
+          <width>101</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font: 75 12pt &quot;Consolas&quot;;
+color: rgb(255, 255, 255);
+background-color: rgb(0, 0, 0);
+gridline-color: rgb(171, 171, 171);</string>
+        </property>
+        <property name="text">
+         <string>UNIDADES</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+       <widget class="QLabel" name="L_VV_INFORMACION_1">
+        <property name="geometry">
+         <rect>
+          <x>440</x>
+          <y>210</y>
+          <width>211</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">background-color: rgb(0, 0, 0);
+font: 16pt &quot;Consolas&quot;;
+color: rgb(255, 255, 255);</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignTop</set>
+        </property>
+       </widget>
+       <widget class="QLabel" name="L_VV_INFORMACION_3">
+        <property name="geometry">
+         <rect>
+          <x>440</x>
+          <y>290</y>
+          <width>211</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">background-color: rgb(0, 0, 0);
+font: 16pt &quot;Consolas&quot;;
+color: rgb(255, 255, 255);</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignTop</set>
+        </property>
+       </widget>
+       <widget class="QLabel" name="L_VV_INFORMACION_2">
+        <property name="geometry">
+         <rect>
+          <x>440</x>
+          <y>250</y>
+          <width>211</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">background-color: rgb(0, 0, 0);
+font: 16pt &quot;Consolas&quot;;
+color: rgb(255, 255, 255);</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignTop</set>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="B_VV_MENU_PRINCIPAL">
+        <property name="geometry">
+         <rect>
+          <x>832</x>
+          <y>640</y>
+          <width>121</width>
+          <height>28</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>MENU PRINCIPAL</string>
+        </property>
+       </widget>
+       <widget class="QListWidget" name="LISTA_7">
+        <property name="geometry">
+         <rect>
+          <x>680</x>
+          <y>110</y>
+          <width>291</width>
+          <height>511</height>
+         </rect>
+        </property>
+        <property name="cursor" stdset="0">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">background-color: rgb(223, 223, 223);
+border-color: rgb(176, 176, 176);
+border: 3px solid rgb(176, 176, 176);</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="L_VV_4">
+        <property name="geometry">
+         <rect>
+          <x>340</x>
+          <y>330</y>
+          <width>101</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font: 75 12pt &quot;Consolas&quot;;
+color: rgb(255, 255, 255);
+background-color: rgb(0, 0, 0);
+gridline-color: rgb(171, 171, 171);</string>
+        </property>
+        <property name="text">
+         <string>UBICACION DE ENTREGA</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+       <widget class="QLabel" name="L_VV_INFORMACION_4">
+        <property name="geometry">
+         <rect>
+          <x>440</x>
+          <y>330</y>
+          <width>211</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">background-color: rgb(0, 0, 0);
+font: 12pt &quot;Consolas&quot;;
+color: rgb(255, 255, 255);
+border: 5px solidrgb(193, 193, 193);</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignTop</set>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="B_VV_ELIMINAR">
+        <property name="geometry">
+         <rect>
+          <x>362</x>
+          <y>650</y>
+          <width>301</width>
+          <height>28</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>ELIMINAR REGISTRO</string>
+        </property>
+       </widget>
+      </widget>
+      <widget class="QWidget" name="ACTUALIZAR_VENTAS">
+       <widget class="QPushButton" name="B_AV_GUARDAR">
+        <property name="geometry">
+         <rect>
+          <x>690</x>
+          <y>620</y>
+          <width>93</width>
+          <height>28</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>GUARDAR</string>
+        </property>
+       </widget>
+       <widget class="QListWidget" name="LISTA_AV">
+        <property name="geometry">
+         <rect>
+          <x>690</x>
+          <y>80</y>
+          <width>291</width>
+          <height>511</height>
+         </rect>
+        </property>
+        <property name="cursor" stdset="0">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">background-color: rgb(223, 223, 223);
+border-color: rgb(176, 176, 176);
+border: 3px solid rgb(176, 176, 176);</string>
+        </property>
+       </widget>
+       <widget class="QTableWidget" name="TABLA_AV">
+        <property name="geometry">
+         <rect>
+          <x>80</x>
+          <y>130</y>
+          <width>541</width>
+          <height>421</height>
+         </rect>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="B_AV_CANCELAR">
+        <property name="geometry">
+         <rect>
+          <x>790</x>
+          <y>620</y>
+          <width>93</width>
+          <height>28</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>CANCELAR</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_20">
+        <property name="geometry">
+         <rect>
+          <x>200</x>
+          <y>570</y>
+          <width>271</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font: 10pt &quot;Consolas&quot;;</string>
+        </property>
+        <property name="text">
+         <string>FECHAS EN FORMATO dd/mm/aaaa</string>
+        </property>
+       </widget>
+      </widget>
+     </widget>
+    </widget>
+    <widget class="QWidget" name="ALMACEN">
+     <widget class="QStackedWidget" name="SW_ALMACEN">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>0</y>
+        <width>991</width>
+        <height>681</height>
+       </rect>
+      </property>
+      <widget class="QWidget" name="MENU_ALMACEN">
+       <widget class="QListWidget" name="LISTA_8">
+        <property name="geometry">
+         <rect>
+          <x>630</x>
+          <y>160</y>
+          <width>341</width>
+          <height>511</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">background-color: rgb(223, 223, 223);
+border-color: rgb(176, 176, 176);
+border: 3px solid rgb(176, 176, 176);</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_8">
+        <property name="geometry">
+         <rect>
+          <x>650</x>
+          <y>110</y>
+          <width>291</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="toolTipDuration">
+         <number>-1</number>
+        </property>
+        <property name="layoutDirection">
+         <enum>Qt::LeftToRight</enum>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font: 14pt &quot;Arial&quot;;
+border-color: rgb(85, 170, 0);
+border: 3px solid rgb(85,170,0);
+text-align: center;</string>
+        </property>
+        <property name="text">
+         <string>MENU VENTAS</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </widget>
+      <widget class="QWidget" name="NUEVO_ALMACEN">
+       <widget class="QPushButton" name="B_NA_GUARDAR">
+        <property name="geometry">
+         <rect>
+          <x>240</x>
+          <y>620</y>
+          <width>93</width>
+          <height>28</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>GUARDAR</string>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="B_NA_REGRESAR">
+        <property name="geometry">
+         <rect>
+          <x>540</x>
+          <y>610</y>
+          <width>93</width>
+          <height>28</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>REGRESAR</string>
+        </property>
+       </widget>
+       <widget class="QTableWidget" name="TABLA_NA">
+        <property name="geometry">
+         <rect>
+          <x>300</x>
+          <y>150</y>
+          <width>481</width>
+          <height>341</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font: 11pt &quot;Consolas&quot;;
+background-color: rgb(225, 235, 255);</string>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="B_NA_MP">
+        <property name="geometry">
+         <rect>
+          <x>360</x>
+          <y>620</y>
+          <width>141</width>
+          <height>21</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>MENÚ PRINCIPAL</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_21">
+        <property name="geometry">
+         <rect>
+          <x>410</x>
+          <y>510</y>
+          <width>271</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font: 10pt &quot;Consolas&quot;;</string>
+        </property>
+        <property name="text">
+         <string>FECHAS EN FORMATO dd/mm/aaaa</string>
+        </property>
+       </widget>
+      </widget>
+      <widget class="QWidget" name="VER_ALMACEN">
+       <widget class="QLabel" name="L_VV_5">
+        <property name="geometry">
+         <rect>
+          <x>320</x>
+          <y>330</y>
+          <width>101</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font: 75 12pt &quot;Consolas&quot;;
+color: rgb(255, 255, 255);
+background-color: rgb(0, 0, 0);
+gridline-color: rgb(171, 171, 171);</string>
+        </property>
+        <property name="text">
+         <string>UNIDADES</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="B_VA_MENU_PRINCIPAL">
+        <property name="geometry">
+         <rect>
+          <x>812</x>
+          <y>640</y>
+          <width>121</width>
+          <height>28</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>MENU PRINCIPAL</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="L_VA_INFORMACION_3">
+        <property name="geometry">
+         <rect>
+          <x>420</x>
+          <y>290</y>
+          <width>211</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">background-color: rgb(0, 0, 0);
+font: 16pt &quot;Consolas&quot;;
+color: rgb(255, 255, 255);</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignTop</set>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="B_VA_REGRESAR">
+        <property name="geometry">
+         <rect>
+          <x>680</x>
+          <y>640</y>
+          <width>93</width>
+          <height>28</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>REGRESAR</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="L_VV_6">
+        <property name="geometry">
+         <rect>
+          <x>320</x>
+          <y>290</y>
+          <width>101</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font: 75 12pt &quot;Consolas&quot;;
+color: rgb(255, 255, 255);
+background-color: rgb(0, 0, 0);
+gridline-color: rgb(171, 171, 171);</string>
+        </property>
+        <property name="text">
+         <string>CANTIDAD</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+       <widget class="QListWidget" name="LISTA_9">
+        <property name="geometry">
+         <rect>
+          <x>660</x>
+          <y>110</y>
+          <width>291</width>
+          <height>511</height>
+         </rect>
+        </property>
+        <property name="cursor" stdset="0">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">background-color: rgb(223, 223, 223);
+border-color: rgb(176, 176, 176);
+border: 3px solid rgb(176, 176, 176);</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="L_VA_INFORMACION_1">
+        <property name="geometry">
+         <rect>
+          <x>420</x>
+          <y>210</y>
+          <width>211</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">background-color: rgb(0, 0, 0);
+font: 16pt &quot;Consolas&quot;;
+color: rgb(255, 255, 255);</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignTop</set>
+        </property>
+       </widget>
+       <widget class="QLabel" name="L_VV_7">
+        <property name="geometry">
+         <rect>
+          <x>320</x>
+          <y>210</y>
+          <width>101</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font: 75 12pt &quot;Consolas&quot;;
+color: rgb(255, 255, 255);
+background-color: rgb(0, 0, 0);
+gridline-color: rgb(171, 171, 171);</string>
+        </property>
+        <property name="text">
+         <string>TIPO DE FRUTA</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+       <widget class="QLabel" name="L_VV_8">
+        <property name="geometry">
+         <rect>
+          <x>320</x>
+          <y>250</y>
+          <width>101</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font: 75 12pt &quot;Consolas&quot;;
+color: rgb(255, 255, 255);
+background-color: rgb(0, 0, 0);
+gridline-color: rgb(171, 171, 171);</string>
+        </property>
+        <property name="text">
+         <string>FRUTA</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+       <widget class="QLabel" name="L_VA_INFORMACION_2">
+        <property name="geometry">
+         <rect>
+          <x>420</x>
+          <y>250</y>
+          <width>211</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">background-color: rgb(0, 0, 0);
+font: 16pt &quot;Consolas&quot;;
+color: rgb(255, 255, 255);</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignTop</set>
+        </property>
+       </widget>
+       <widget class="QLabel" name="L_VA_INFORMACION_4">
+        <property name="geometry">
+         <rect>
+          <x>420</x>
+          <y>330</y>
+          <width>211</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">background-color: rgb(0, 0, 0);
+font: 12pt &quot;Consolas&quot;;
+color: rgb(255, 255, 255);
+border: 5px solidrgb(193, 193, 193);</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignTop</set>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="B_VA_ELIMINAR">
+        <property name="geometry">
+         <rect>
+          <x>400</x>
+          <y>630</y>
+          <width>231</width>
+          <height>28</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>ELIMINAR REGISTRO</string>
+        </property>
+       </widget>
+      </widget>
+      <widget class="QWidget" name="ACTUALIZAR_ALMACEN">
+       <widget class="QPushButton" name="B_AA_GUARDAR">
+        <property name="geometry">
+         <rect>
+          <x>660</x>
+          <y>610</y>
+          <width>93</width>
+          <height>28</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>GUARDAR</string>
+        </property>
+       </widget>
+       <widget class="QListWidget" name="LISTA_AA">
+        <property name="geometry">
+         <rect>
+          <x>660</x>
+          <y>70</y>
+          <width>291</width>
+          <height>511</height>
+         </rect>
+        </property>
+        <property name="cursor" stdset="0">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">background-color: rgb(223, 223, 223);
+border-color: rgb(176, 176, 176);
+border: 3px solid rgb(176, 176, 176);</string>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="B_AA_CANCELAR">
+        <property name="geometry">
+         <rect>
+          <x>760</x>
+          <y>610</y>
+          <width>93</width>
+          <height>28</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>CANCELAR</string>
+        </property>
+       </widget>
+       <widget class="QTableWidget" name="TABLA_AA">
+        <property name="geometry">
+         <rect>
+          <x>50</x>
+          <y>120</y>
+          <width>541</width>
+          <height>421</height>
+         </rect>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_22">
+        <property name="geometry">
+         <rect>
+          <x>160</x>
+          <y>560</y>
+          <width>271</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font: 10pt &quot;Consolas&quot;;</string>
+        </property>
+        <property name="text">
+         <string>FECHAS EN FORMATO dd/mm/aaaa</string>
+        </property>
+       </widget>
+      </widget>
+     </widget>
+    </widget>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1005</width>
+     <height>26</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
